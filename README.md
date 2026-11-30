@@ -43,13 +43,13 @@ Windows Forms ile klavye olaylarının (KeyDown / KeyUp) nasıl yakalandığın�
 
 ## Ekran Görüntüleri
 
-![Kayıt aktifken tuş olayları](screenshots/ekran1.png)
+![Uygulamanın başlangıç ekranı](screenshots/ekran1.png)
 
-*Kayıt aktifken tuş olayları*
+*Uygulamanın başlangıç ekranı*
 
-![Kayıtların TXT dosyasına kaydedilmesi](screenshots/ekran2.png)
+![Zaman bilgisiyle kaydedilen tuş olayları ve istatistikler](screenshots/ekran2.png)
 
-*Kayıtların TXT dosyasına kaydedilmesi*
+*Zaman bilgisiyle kaydedilen tuş olayları ve istatistikler*
 
 ## Bilinen Sınırlamalar / Geliştirme Notları
 
